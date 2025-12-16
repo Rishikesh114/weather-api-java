@@ -19,3 +19,6 @@ A full-stack weather application built with **Java Spring Boot** that not only f
 1. **Clone the repository**
    ```bash
    git clone [https://github.com/Rishikesh114/weather-api-java.git](https://github.com/Rishikesh114/weather-api-java.git)
+
+## 📸 Screenshots
+<img width="1911" height="963" alt="Screenshot 2025-12-16 194732" src="https://github.com/user-attachments/assets/9d5f69c5-dbfa-4740-9143-278064b80f6e" />
